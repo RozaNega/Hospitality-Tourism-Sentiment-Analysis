@@ -1,0 +1,42 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Raw datasets
+data/raw/
+
+# Generated and processed datasets
+data/cleaned/
+data/curated/
+data/sentiment/
+
+# Logs
+logs/
+*.log
+
+# Generated reports and large figures
+reports/
+
+# Environment variables
+.env
+.env.*
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
